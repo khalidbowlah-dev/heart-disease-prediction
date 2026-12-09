@@ -1,0 +1,17 @@
+Held-Out Cohort,Model,Configuration,BA Lower 95%,BA Upper 95%,AUC Lower 95%,AUC Upper 95%,Valid Bootstrap Samples
+cleveland,Logistic Regression,Without Indicators,0.698,0.7946,0.7887,0.8765,1000
+cleveland,Logistic Regression,With Indicators,0.7348,0.8227,0.8322,0.9075,1000
+cleveland,Random Forest,Without Indicators,0.7095,0.8008,0.804,0.8918,1000
+cleveland,Random Forest,With Indicators,0.7478,0.8391,0.8251,0.9061,1000
+hungarian,Logistic Regression,Without Indicators,0.778,0.8644,0.854,0.9286,1000
+hungarian,Logistic Regression,With Indicators,0.7741,0.8673,0.8694,0.9402,1000
+hungarian,Random Forest,Without Indicators,0.7822,0.8714,0.8239,0.911,1000
+hungarian,Random Forest,With Indicators,0.782,0.8719,0.8322,0.9144,1000
+switzerland,Logistic Regression,Without Indicators,0.559,0.8782,0.5224,0.9345,1000
+switzerland,Logistic Regression,With Indicators,0.4624,0.8492,0.4872,0.9402,1000
+switzerland,Random Forest,Without Indicators,0.5558,0.8696,0.5326,0.9526,1000
+switzerland,Random Forest,With Indicators,0.5166,0.8889,0.5168,0.9643,1000
+va,Logistic Regression,Without Indicators,0.5915,0.7463,0.6413,0.8109,1000
+va,Logistic Regression,With Indicators,0.6203,0.7659,0.6609,0.8181,1000
+va,Random Forest,Without Indicators,0.584,0.74,0.6158,0.7997,1000
+va,Random Forest,With Indicators,0.5887,0.7409,0.6341,0.8048,1000
